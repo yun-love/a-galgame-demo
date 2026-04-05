@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\main.cpp.obj -c D:\\CPP\\t-01\\src\\main.cpp",
+  "file": "D:/CPP/t-01/src/main.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\read-json.cpp.obj -c D:\\CPP\\t-01\\src\\read-json.cpp",
+  "file": "D:/CPP/t-01/src/read-json.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/read-json.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\AppInit\\AppInit.cpp.obj -c D:\\CPP\\t-01\\src\\AppInit\\AppInit.cpp",
+  "file": "D:/CPP/t-01/src/AppInit/AppInit.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/AppInit/AppInit.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\imgui.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\imgui.cpp",
+  "file": "D:/CPP/t-01/src/imgui/imgui.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/imgui.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\imgui_draw.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\imgui_draw.cpp",
+  "file": "D:/CPP/t-01/src/imgui/imgui_draw.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/imgui_draw.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\imgui_widgets.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\imgui_widgets.cpp",
+  "file": "D:/CPP/t-01/src/imgui/imgui_widgets.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\imgui_tables.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\imgui_tables.cpp",
+  "file": "D:/CPP/t-01/src/imgui/imgui_tables.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/imgui_tables.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\imgui_demo.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\imgui_demo.cpp",
+  "file": "D:/CPP/t-01/src/imgui/imgui_demo.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/imgui_demo.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\backends\\imgui_impl_glfw.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\backends\\imgui_impl_glfw.cpp",
+  "file": "D:/CPP/t-01/src/imgui/backends/imgui_impl_glfw.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/backends/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "D:/CPP/t-01/build",
+  "command": "C:\\Users\\yun-love\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MartinStorsjo.LLVM-MinGW.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\llvm-mingw-20260324-ucrt-x86_64\\bin\\clang++.exe -ID:/CPP/t-01/src/imgui -ID:/CPP/t-01/src/imgui/backends -ID:/CPP/t-01/include -ID:/imgui/glfw/include -IC:/VulkanSDK/1.4.341.1/Include  -DVK_PROTOTYPES -std=gnu++17 -o CMakeFiles\\application.dir\\src\\imgui\\backends\\imgui_impl_vulkan.cpp.obj -c D:\\CPP\\t-01\\src\\imgui\\backends\\imgui_impl_vulkan.cpp",
+  "file": "D:/CPP/t-01/src/imgui/backends/imgui_impl_vulkan.cpp",
+  "output": "D:/CPP/t-01/build/CMakeFiles/application.dir/src/imgui/backends/imgui_impl_vulkan.cpp.obj"
+}
+]
